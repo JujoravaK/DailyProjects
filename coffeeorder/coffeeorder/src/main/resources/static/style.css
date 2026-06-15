@@ -1,0 +1,42 @@
+h1{
+    background-color: #8f3737;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 6px;
+    color: whitesmoke;
+}
+#coffeeForm,#orderList{
+    background-image: url("https://images.stockcake.com/public/0/6/6/066abd94-a88c-4c0f-9a42-87d0a3fd6ab4_medium/aromatic-coffee-beans-stockcake.jpg");
+    margin: 10px;
+    background-size: 500px;
+    background-repeat: no-repeat;
+    padding: 20px;
+    border-radius: 6px;
+    color: black;
+
+    width: 500px;
+    font-size: 24px;
+    padding-inline: 10px;
+    gap: 15px;
+}
+#type{
+    padding: 10px;
+    border-radius: 8px;
+}
+button{
+
+    padding: 10px;
+    background-color: #b6b3b3;
+    border-radius: 10px;
+
+}
+body{
+
+    align-content: center;
+    border-radius: 10px;
+    padding: 10px;
+
+
+
+
+}

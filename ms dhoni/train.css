@@ -1,0 +1,26 @@
+h1{
+    background-color: rgb(196, 114, 141);
+    padding: 10px;
+    color: white;
+    margin: 10px;
+    border-radius: 10px;
+}
+body{
+    margin: 10px;
+    background-color: rgb(167, 99, 141);
+}
+.tick{
+    display: grid;
+    grid-template-columns: auto auto;
+    padding: 10px;
+    background-color: rgb(235, 202, 220);
+    margin: 10px;
+    border-radius: 10px;
+
+}
+.tick div{
+    padding: 10px;
+}
+.tick input{
+    padding: 10px;
+}

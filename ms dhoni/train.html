@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="train.css">
+</head>
+<body>
+    <div class="tick">
+        <div>   <form>
+                <h1>3AC Train Seat Booking...</h1>
+                <label>Seat Number : </label>
+                <input type="number" id="n1"><br>
+                <button type="button" onclick="seat()">Alloted seat</button><br>
+                <h3 id="result"></h3>
+            </form></div> 
+    <div><form>
+        <h1>2AC Train Seat Booking...</h1>
+        <label>Seat Number : </label>
+        <input type="number" id="n2">
+        <button type="button" onclick="seat2()">Alloted seat</button>
+        <h3 id="result2"></h3>
+    </form></div>
+    </div>
+</body>
+<script>
+    function seat(){
+        let num1=document.getElementById("n1").value
+        if(num1>80 || num1<0){
+             document.getElementById("result").textContent="Invalid seat number."
+        }
+        else if(num1%8==0){
+            document.getElementById("result").textContent="The alloted seat for you is sideupper."
+        }
+        else if(num1%8==7){
+            document.getElementById("result").textContent="The alloted seat for you is sidelower."
+        }
+        else if(num1%8==1 || num1%8==4){
+            document.getElementById("result").textContent="The alloted seat for you is lower."
+        }
+        else if(num1%8==2 || num1%8==5){
+            document.getElementById("result").textContent="The alloted seat for you is middle."
+        }
+        else {
+            document.getElementById("result").textContent="The alloted seat for you is upper."
+        }
+        
+    }
+    function seat2(){
+        let num1=document.getElementById("n2").value
+        if(num1>60 || num1<0){
+             document.getElementById("result2").textContent="Invalid seat number."
+        }
+        else if(num1%6==0){
+            document.getElementById("result2").textContent="The alloted seat for you is sideupper."
+        }
+        else if(num1%6==5){
+            document.getElementById("result2").textContent="The alloted seat for you is sidelower."
+        }
+        else if(num1%6==1 || num1%6==3){
+            document.getElementById("result2").textContent="The alloted seat for you is lower."
+        }
+        else {
+            document.getElementById("result2").textContent="The alloted seat for you is upper."
+        }
+    }
+</script>
+</html>

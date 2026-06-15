@@ -1,0 +1,129 @@
+h1{
+    background-color: rgba(82, 76, 83, 0.717);
+    padding: 15px;
+    border-radius: 10px;
+}
+body{
+    background-color: rgb(201, 190, 205);
+    padding-left: 10px;
+    padding-right: 10px;
+    color: rgb(48, 42, 46);
+    font-family: cursive;
+}
+header{
+    background-color: rgb(160, 142, 176);
+    padding:10px;
+    border-radius: 10px;
+    text-align: center;
+}
+footer{
+    background-color:  rgb(160, 142, 176);
+    padding:8px;
+    border-radius: 10px;
+    color: rgba(31, 1, 36, 0.509);
+    text-align: center;
+    font-family: "Blackadder ITC";
+    font-size: 25px;
+}
+table{
+    padding: 10px;
+    border-radius: 9px;
+    align-items: center;
+    border-style: double;
+}
+.f1 input,textarea{
+    background-color: rgba(112, 90, 111, 0.509);
+    margin: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    border-color: rgb(97, 76, 117);
+    border-style: ridge;
+    color: black;
+}
+
+.f1{
+margin: 30px;
+border: 20px;
+background-color:rgba(237, 223, 236, 0.788);
+padding: 10px;
+border-color: rgb(13, 6, 21);
+border-radius: 10px;
+}
+.flexbox{
+    display: flex;
+    background-color: rgb(185, 185, 186);
+    justify-content: space-evenly;
+}
+.flexbox div{
+    background-color: rgba(155, 111, 160, 0.712);
+    margin: 10px;
+    padding: 20px;
+    font-size: 24px;
+}
+.gridbox{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    background-color: rgb(213, 205, 220);
+    justify-content: center;
+}
+.gridbox div{
+    background-color: rgba(181, 144, 199, 0.847);
+    margin: 10px;
+    padding: 20px;
+    font-size: 24px;
+}
+.calchead{
+    background-color: rgba(147, 111, 145, 0.852)
+}
+.asmd{
+    display: grid;
+    width: 200px;
+    grid-template-columns: auto auto ;
+    background-color: rgba(135, 124, 145, 0.865);
+    justify-content: left;
+    border-radius: 5px;
+}
+.asmd div{
+    background-color: rgba(105, 74, 120, 0.817);
+    margin: 10px;
+    padding: 20px;
+    font-size: 24px;
+    border-radius: 10px;
+}
+.calc input{
+    padding: 10px;
+    border-radius: 9px;
+    align-items: center;
+    border-style: double;
+    margin: 10px;
+}
+.calc input{
+    background-color: rgb(224, 207, 241);
+}
+.oddoreven{
+    background-color: rgba(92, 45, 66, 0.418);
+    padding: 5px;
+    border-radius: 10px;
+    margin: 10px;
+}
+.oddoreven input{
+    padding: 10px;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 5px;
+    border-style: double;
+    background-color: rgba(245, 226, 249, 0.495);
+}
+.oddoreven label{
+    padding: 10px;
+    margin: 10px;
+    padding: 15px;
+}
+.oddoreven button{
+    padding: 10px;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 5px;
+    border-style: double;
+    background-color: rgba(245, 226, 249, 0.495);
+}

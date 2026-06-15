@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bikes</title>
+    <link rel="stylesheet" href="new.css">
+</head>
+<body>
+    
+    
+    <h1 style="color: rgb(250, 245, 250);"><center>SUPER BIKES</center></h1>
+    <hr>
+    <header>explore many super bikes.</header>
+    <p>many youngster loves to ride super bikes.</p>
+    <table border="1" >
+        <tr>
+            <th>Name</th>
+            <th>Year</th>
+        </tr>
+        <tr>
+            <td>anu</td>
+            <td>2006</td>
+        </tr>
+        <tr>
+            <td>bala</td>
+            <td>2007</td>
+        </tr>
+    </table>
+    
+    <div class="f1" >
+    <form >
+        <label>firstname</label>
+        <input type="text" placeholder="firstname">
+        <br>
+        <label>phone</label>
+        <input type="number" placeholder="eg:1234567891">
+        <br>
+        <label>dob</label>
+        <input type="date" placeholder="25-03-2006">
+        <br>
+        <label>email</label>
+        <input type="email" placeholder="email">
+        <br>
+        <label>address</label>
+        <textarea></textarea>
+        
+    </form>
+    </div>
+    <div class="flexbox">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+    </div>
+    <div class="gridbox">
+        <div><center>1</center><br>name of the person</div>
+        <div><center>2</center><br>name ofthe person</div>
+        <div><center>3</center><br>name of the person</div>
+        <div><center>4</center><br>name of the person</div>
+        <div><center>5</center><br>name of the person</div>
+        <div><center>6</center><br>name of the person</div>
+    </div>
+    <div>
+
+        
+    <form class="calc" >
+        
+        <h1 class="calchead"> calculator</h1>
+        <label>Number 1: </label>
+        <input type="number" id="n1"> <br>
+        <label>Number 2: </label>
+        <input type="number" id="n2">
+        <br>
+        <div class="asmd">
+        <div><button type="button" onclick="add()">add</button><br></div>
+        <div><button type="button" onclick="sub()">sub</button><br></div>
+        <div><button type="button" onclick="mul()">mul</button><br></div>
+        <div><button type="button" onclick="div()">div</button><br></div>
+        
+        </div>
+        <p id="result"></p><br>
+    </form>
+    </div>
+    <form class="oddoreven">
+        <h3>To find the addition of the 2 numbers is odd or even.</h3><br>
+        <label>Number 1: </label>
+        <input type="number" id="a1" ><br>
+        <label>Number 2: </label>
+        <input type="number" id="a2"><br>
+        <button type="button" onclick="oddeven()">check</button>
+        <p id="oddeven"></p>
+        
+
+    </form>
+    
+    <footer>
+        <marquee>for more super bikes subscribe(❁´◡`❁)</marquee>
+    </footer>
+</body>
+<script>
+        function add(){
+            let num1=document.getElementById("n1").value
+            let num2=document.getElementById("n2").value
+            let sum=Number(num1)+Number(num2)
+            document.getElementById("result").textContent="Add of "+num1+" + "+num2+" = "+sum
+          
+        }
+        function sub(){
+            let num1=document.getElementById("n1").value
+            let num2=document.getElementById("n2").value
+            let diff=Number(num1)-Number(num2)
+            document.getElementById("result").textContent="Sub of "+num1 +" - "+num2+" = "+diff
+        }
+        function mul(){
+            let num1=document.getElementById("n1").value
+            let num2=document.getElementById("n2").value
+            let mu=Number(num1)*Number(num2)
+            document.getElementById("result").textContent="Mul of "+num1 +" x "+num2+" = "+mu
+        }
+        function div(){
+            let num1=document.getElementById("n1").value
+            let num2=document.getElementById("n2").value
+            if(num2==0){
+                document.getElementById("result").textContent="Division by zero is not possible!.."
+            }
+            else{
+            let divv=Number(num1)/Number(num2)
+            document.getElementById("result").textContent="Div of "+num1 +" / "+num2+" = "+divv
+            }
+        }
+        function oddeven(){
+            let add1=document.getElementById("a1").value
+            let add2=document.getElementById("a2").value
+            let sum=Number(add1)+Number(add2)
+            // document.getElementById("oddeven").textContent="Add of "+num1+" + "+num2+" = "+sum
+            var oe=0
+            while(sum!=0){
+                oe+=sum%10;
+                sum=Math.floor(sum/10);
+            }
+            if(oe%2==0){
+                document.getElementById("oddeven").textContent="The given number "+oe+" is even."
+            }
+            else{
+                document.getElementById("oddeven").textContent="The given number "+oe+" is odd."
+            }
+        }
+    </script>
+</html>
